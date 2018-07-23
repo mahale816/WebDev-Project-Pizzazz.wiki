@@ -27,7 +27,7 @@ Problem Statement: To help users find affordable dining services in their locali
 
 Roles:
 
-Admin: Will be able to CRUD user details and update shop specifics.
+Admin: Will be able to CRUD user details and update restaurant specifics.
 
 Anonymous user: Can view listings with ratings and reviews but cannot give a review or ratings.
 
@@ -42,3 +42,17 @@ Target audience: The project aims at fulfilling the needs of people searching fo
 Solution proposal: The web solution proposed would give a list of restaurants near the user based on the rating of the restaurant and the distance from the user. The users can also find places based on the type of dining place they are looking for. The users have the option to sort the restaurants as per the different criteria like cost, average rating, distance from them, etc.
 
 Data Source(s):
+
+Topic 3 -
+
+Problem Statement: To help users find books of their choices online
+
+Roles - 
+Admin: Will be able to CRUD user details and update book specifics.
+
+Anonymous user: Can view listings with ratings and reviews but cannot give a review or ratings.
+
+Logged in user i) General :  
+
+
+
