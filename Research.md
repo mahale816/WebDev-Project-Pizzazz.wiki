@@ -40,3 +40,5 @@ iii) Restaurant/Hotel Owner: Can upload a new listings with details asked and ge
 Target audience: The project aims at fulfilling the needs of people searching for places to eat in their locality.
 
 Solution proposal: The web solution proposed would give a list of restaurants near the user based on the rating of the restaurant and the distance from the user. The users can also find places based on the type of dining place they are looking for. The users have the option to sort the restaurants as per the different criteria like cost, average rating, distance from them, etc.
+
+Data Source(s):
